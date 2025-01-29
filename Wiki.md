@@ -1,1 +1,0 @@
-Team-Thirty-Six wiki.
