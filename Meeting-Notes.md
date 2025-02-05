@@ -6,5 +6,5 @@ It will be regularly updated
 
 | Meeting        | Date       | Summary                                    | Link                 |
 |---------------|-----------|--------------------------------------------|----------------------|
-| First Meeting | 2025-01-28 | Initial team setup and project discussion | [Minutes](First-Meeting) |
-| Second Meeting | 2025-02-04 | Assigned roles and planned milestones     | [Minutes](Second-Meeting) |
+| First Meeting | 2025-01-28 | Initial TA introduction and repo setup  | [Minutes](First-Meeting) |
+| Second Meeting | 2025-02-04 | TA meeting     | [Minutes](Second-Meeting) |
