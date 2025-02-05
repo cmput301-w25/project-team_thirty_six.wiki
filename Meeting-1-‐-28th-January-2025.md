@@ -1,5 +1,3 @@
-# Meeting 1 - 28th January 2025
-
 **Location:** In-Person (NREF 2-001)
 
 **Attendees:** `Rhiyon`, `Lawrence`, `Sheldon`, `Daniel`, `Dalton`, `Haasya`, `Carlin (TA)`
