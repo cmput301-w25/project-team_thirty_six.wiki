@@ -1,5 +1,0 @@
-- Met the TA for the group
-- Decided on a team name
-- Created the project repository
-- Created the Android Studio Project
-- Added some of the user stories
