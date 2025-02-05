@@ -1,1 +1,14 @@
 Welcome to the project-team_thirty_six wiki!
+
+This wiki will serve as the documentation for our CMPUT 301 group project.
+
+Here you will find meetings notes, project guidelines and other relevant details to come. 
+
+Since project guidelines will evolve throughout the course of development, all versions of the requirements will be archived along with a record of any modifications made to previous versions.
+
+Quick Links
+
+- [Meeting Notes](Meeting-Notes)
+- [CRC cards](CRC-Cards)
+- [Project Guidelines](Project-Guidelines)
+
