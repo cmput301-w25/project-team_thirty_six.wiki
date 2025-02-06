@@ -6,5 +6,5 @@ It will be regularly updated
 
 | Meeting        | Date       | Summary                                    | Link                 |
 |---------------|-----------|--------------------------------------------|----------------------|
-| First Meeting | 2025-01-28 | Initial TA introduction and repo setup  | [Minutes](First-Meeting) |
+| First Meeting | 2025-01-28 | Initial TA introduction and repo setup  | [Minutes](Meeting-Notes/Meeting-1-2025-01-28) |
 | Second Meeting | 2025-02-04 | TA meeting     | [Minutes](Second-Meeting) |
