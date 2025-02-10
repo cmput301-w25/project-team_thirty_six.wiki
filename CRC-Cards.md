@@ -1,1 +1,1 @@
-![Mood Application Project CRC Cards](https://github.com/user-attachments/assets/537d711c-d207-49c2-89e7-de422674f41a)
+![Mood Application CRC Cards](https://github.com/user-attachments/assets/a165d4bd-b569-458b-a2d3-8f0d97f8aa9d)
