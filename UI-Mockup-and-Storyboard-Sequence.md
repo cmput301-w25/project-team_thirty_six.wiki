@@ -6,10 +6,25 @@
 ![image](https://github.com/user-attachments/assets/9a52e575-4322-4353-b4e4-598782c5f1f3)
 US 03.01.01 :  Profile with a unique username
 
+## Add Moods
+![image](https://github.com/user-attachments/assets/008c8fa7-b0d7-4c8a-90ae-bb40c8a125e8)
+* US 01.01.01 : As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
+* US 01.02.01 : As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.
+* US 01.03.01 : As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
+* US 01.04.01 : As a participant, I want to view a given mood event and all its available details.
+* US 02.01.01 : As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
+* US 02.02.01 : As a participant, I want to express the reason why for a mood event using a photograph.
+* US 02.03.01 : As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+* US 02.04.01 : As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
+
+# Edit and delete Mood event
+![image](https://github.com/user-attachments/assets/603b5b8f-cb7b-435c-bdc4-53382f91670b)
+
+* US 01.05.01 : As a participant, I want to edit the details of a given mood event of mine.
+* US 01.06.01 : As a participant, I want to delete a given mood event of mine.
+
 ## Mood History
-![image](https://github.com/user-attachments/assets/3da0b44a-9ee5-472c-8f79-bb381f610fe4)
-
-
+![image](https://github.com/user-attachments/assets/d6c9cd73-56f9-48aa-9240-cf7f4308bfb1)* * 
 * US 04.01.01 : As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
 * US 04.02.01 : As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
 * US 04.03.01 : As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
