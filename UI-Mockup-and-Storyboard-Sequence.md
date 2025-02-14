@@ -1,4 +1,4 @@
-
+# UI Storyboard Sequence
 <img width="1173" alt="Figma Diagram" src="https://github.com/user-attachments/assets/0c651bc5-8521-4619-817f-c6dd2f867c8c" />
 
 
