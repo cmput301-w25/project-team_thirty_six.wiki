@@ -6,6 +6,6 @@ It will be regularly updated
 
 | Meeting        | Date       | Summary                                    | Link                 |
 |---------------|-----------|--------------------------------------------|----------------------|
-| First Meeting | 2025-01-28 | Initial TA introduction and repo setup  | [Minutes](Meeting-Notes/Meeting-1-2025-01-28) |
+| First Meeting | 2025-01-28 | Initial TA introduction and repo setup  | [Minutes](Meeting‐Notes-Meeting‐1‐2025‐01‐28#agenda-and-discussion-points) |
 | Second Meeting | 2025-02-04 | TA meeting     | [Minutes](Second-Meeting) |
 | Working on project | 2025-02-08 | Team Discord meeting     | [Minutes](General-Meeting) |
