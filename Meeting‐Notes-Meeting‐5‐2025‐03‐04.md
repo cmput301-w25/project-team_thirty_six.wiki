@@ -16,3 +16,21 @@
   - Atleast 1 unit test per function that can be tested
   - Atleast 1 unit test per user story
   - Main area to test: `Functionality`, `Moods being properly tested`, `Updates to profile`
+
+### Team Follow-up Questions
+At the end of the team meeting, each member must answer the following:
+- What have you done over the last week?
+- What are you planning to do? (Prevents conflict and allows more tasks to be accomplished)
+- **What is blocking you?**
+
+`Dalton`
+
+`Daniel`
+
+`Sheldon`
+
+`Haasya`
+
+`Rhiyon`
+
+`Lawrence`
