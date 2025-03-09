@@ -19,18 +19,40 @@
 
 ### Team Follow-up Questions
 At the end of the team meeting, each member must answer the following:
-- What have you done over the last week?
-- What are you planning to do? (Prevents conflict and allows more tasks to be accomplished)
-- **What is blocking you?**
 
-`Dalton`
+1️⃣ What have you done over the last week?
 
-`Daniel`
+2️⃣ What are you planning to do? _(Prevents conflict and allows more tasks to be accomplished)_
 
-`Sheldon`
+3️⃣ What is blocking you?
 
-`Haasya`
+**`Dalton`**
+- Did: Created and added Mood functionality
+- Plan: Will add testing and finish it up
+- Blocks: Will look for workarounds for storage, credit card info for database
+- Edit: Credit card issues resolved
 
-`Rhiyon`
+**`Daniel`**
+- Did: Had midterms the week prior, was unable to do much except the login page, splash screen (default page) and the sign up page
+- Plan: Implement tests on the former, the history page _(already being implemented)_
+- Blocks: No Blocks
 
-`Lawrence`
+**`Sheldon`**
+- Did: 
+- Plan: 
+- Blocks: 
+
+**`Haasya`**
+- Did: 
+- Plan: Update Wiki fully, UML diagram
+- Blocks: Not conversant with UML fully, will do it through pair programming approach
+
+**`Rhiyon`**
+- Did: 
+- Plan: 
+- Blocks:
+
+**`Lawrence`**
+- Did: 
+- Plan: 
+- Blocks:
