@@ -7,8 +7,8 @@ It will be regularly updated
 | Meeting        | Date       | Summary                                    | Link                 |
 |---------------|-----------|--------------------------------------------|----------------------|
 | First Meeting | 2025-01-28 | Initial TA introduction and repo setup  | [Minutes](Meeting‐Notes-Meeting‐1‐2025‐01‐28#agenda-and-discussion-points) |
-| Second Meeting | 2025-02-04 | TA meeting     | [Minutes](Meeting‐Notes-Meeting‐2‐2025‐02‐04#agenda-and-discussion-points) |
+| Second Meeting | 2025-02-04 | TA meeting     | [Minutes](Second-Meeting) |
 | Informal Meeting | 2025-02-08 | Team Discord meeting     | [Minutes](General-Meeting) |
 | Third Meeting | 2025-02-11 | Lab Meeting | [Minutes](Meeting‐Notes-Meeting‐3‐2025‐02‐11#agenda-and-discussion-points) |
-| Forth Meeting | 2025-02-05 | Lab meeting     | [Minutes](Meeting‐Notes-Meeting‐4‐2025‐02‐25#agenda-and-discussion-points) |
+| Forth Meeting | 2025-02-05 | Lab meeting     | [Minutes](Meeting-3-February-25.) |
 | Fifth meeting | 2025-03-04 | Lab Meeting| [Minutes](Meeting‐Notes-Meeting‐5‐2025‐03‐04#agenda-and-discussion-points) |
