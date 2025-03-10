@@ -1,6 +1,5 @@
 # UI Storyboard Sequence
-<img width="1173" alt="Figma Diagram" src="https://github.com/user-attachments/assets/0c651bc5-8521-4619-817f-c6dd2f867c8c" />
-
+![image](https://github.com/user-attachments/assets/7fce1a46-1937-4552-a8a7-e633f13206b9)
 
 # UI Mockup and Comments
 ## Sign up and Profile creation
