@@ -8,7 +8,7 @@
   - [📅 Meeting 4 - 25th February 2025](Meeting‐Notes/Meeting‐4‐2025‐02‐25)
   - [📅 Meeting 5 - 4th March 2025](Meeting‐Notes/Meeting‐5‐2025‐03‐04)
   - [🎧 Informal Meeting 2 - Discord](General-Meeting-2) 
-  - [📅 Meeting 6 - 11th March 2025](Meeting-Notes/Meeting-6-March-11)    
+  - [📅 Meeting 6 - 11th March 2025](Meeting‐Notes/Meeting‐6‐2025‐03‐11)    
 - [📦 CRC Cards](CRC-Cards)
 - [🎨 UI Mockup and Storyboard Sequence](https://github.com/cmput301-w25/project-team_thirty_six/wiki/UI-Mockup-and-Storyboard-Sequence)
 - [📄 UML Diagram](https://github.com/cmput301-w25/project-team_thirty_six/blob/main/UML_PROJECT.svg)
