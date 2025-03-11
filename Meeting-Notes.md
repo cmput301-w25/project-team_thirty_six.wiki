@@ -13,4 +13,4 @@ It will be regularly updated
 | Forth Meeting | 2025-02-05 | Lab meeting     | [Minutes](Meeting‐Notes-Meeting‐4‐2025‐02‐25) |
 | Fifth meeting | 2025-03-04 | Lab Meeting| [Minutes](Meeting‐Notes-Meeting‐5‐2025‐03‐04) |
 | Informal Meeting (2) | 2025-03-10 | Team Discord Meeting | [Minutes](General-Meeting-2) |
-| Sixth Meeting | 2025-03-11 | Lab Meeting/Demo | [Minutes](Meeting-6-March-11) |
+| Sixth Meeting | 2025-03-11 | Lab Meeting/Demo | [Minutes](Meeting‐Notes-Meeting‐6‐2025‐03‐11) |
