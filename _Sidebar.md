@@ -1,8 +1,8 @@
 # 📌 Navigation  
 - [🏠 Home](Home)
 - [📜 Project Guidelines](Project-Guidelines)
-  - [Initial Project Description](Initial-Project-Description)
-  - [Updated Project Description](Updated-Project-Description)
+  - [Initial Project Description - Jan 27th](Initial-Project-Description)
+  - [Updated Project Description - Mar 11th](Updated-Project-Description)
   - [Summary of Changes](Summary-of-Changes)
 - [📝 Meeting Notes](Meeting-Notes)  
   - [Meeting 1 - 28th January 2025](Meeting‐Notes-Meeting‐1‐2025‐01‐28)  
