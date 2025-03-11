@@ -33,22 +33,22 @@ At the end of the team meeting, each member must answer the following:
 - Plan: 
 - Blocks: 
 
-**`Sheldon`**
-- Did: 
-- Plan: 
-- Blocks: 
-
 **`Haasya`**
 - Did: 
 - Plan: 
 - Blocks: 
+
+**`Lawrence`**
+- Did: 
+- Plan: 
+- Blocks:
 
 **`Rhiyon`**
 - Did: 
 - Plan: 
 - Blocks:
 
-**`Lawrence`**
+**`Sheldon`**
 - Did: 
 - Plan: 
-- Blocks:
+- Blocks: 
