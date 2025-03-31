@@ -16,31 +16,31 @@ At the end of the team meeting, each member must answer the following:
 3️⃣ What is blocking you?
 
 **`Dalton`**
-- Did: 
-- Plan: 
+- Did: Tests, fixed bug with location, UML diagram, added the query to restrict private moods
+- Worked on: Final UML diagram 
 - Blocks: `N/A`
 
 **`Daniel`**
 - Did: 
-- Plan: 
+- Worked on: 
 - Blocks: `N/A`
 
 **`Sheldon`**
-- Did: 
-- Plan: 
+- Did: `N/A`
+- Worked on: Final UML diagram 
 - Blocks: `N/A`
 
 **`Haasya`**
-- Did: 
-- Plan: 
+- Did: Themes for bonus feature, UML diagram, 
+- Worked on: Completed themes
 - Blocks: `N/A`
 
 **`Rhiyon`**
-- Did: 
-- Plan: 
+- Did: Tests, comments
+- Worked on: Follow tests
 - Blocks: `N/A`
 
 **`Lawrence`**
-- Did: 
-- Plan: 
+- Did: Comments, attempted tests
+- Worked on: Bonus features themes
 - Blocks: `N/A`
