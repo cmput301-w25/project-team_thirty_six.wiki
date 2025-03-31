@@ -44,17 +44,17 @@ At the end of the team meeting, each member must answer the following:
 **`Dalton`**
 - Did: Made map look nice, and made the filtering on the map. Added the mood feed to the map
 - Plan: I will add the query to restrict private moods and minor bug fixes
-- Blocks: nothin'
+- Blocks: `N/A`
 
 **`Daniel`**
 - Did: Mood feed and filters for mood feed.
 - Plan: unit and intent tests for feed.
-- Blocks: No Blocks
+- Blocks: `N/A`
 
 **`Sheldon`**
 - Did: Added search menu, added three recent moods to home screen and added currentuser as intent for mood details
 - Plan: fix clutterin on UI and database and intent tests
-- Blocks: nothing
+- Blocks: `N/A`
 
 **`Haasya`**
 - Did: added image size validation, user error message for incorrect size, implemented draft 5km radius view
@@ -64,7 +64,7 @@ At the end of the team meeting, each member must answer the following:
 **`Rhiyon`**
 - Did: Following Feature, Follow requests feature.
 - Plan: unit and intent test for following and follower, add views for user's followers and following in the profile with links to the user pages on click.
-- Blocks: nothing
+- Blocks: `N/A`
 
 **`Lawrence`**
 - Did: Tested out the maps features and tried implementing wow factor
