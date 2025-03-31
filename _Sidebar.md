@@ -15,5 +15,5 @@
   - [Meeting 6 - 11th March 2025](Meeting‐Notes-Meeting‐6‐2025‐03‐11)    
 - [📦 CRC Cards](CRC-Cards)
 - [🎨 UI Mockup and Storyboard Sequence](https://github.com/cmput301-w25/project-team_thirty_six/wiki/UI-Mockup-and-Storyboard-Sequence)
-- [🔗 UML Diagram](https://github.com/cmput301-w25/project-team_thirty_six/blob/main/UML_PROJECT.svg)
+- [🔗 UML Diagram](UML Diagram)
 
