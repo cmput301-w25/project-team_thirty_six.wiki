@@ -9,7 +9,7 @@
 ## Agenda and Discussion Points
 
 ### Demo with Carlin
-- login with daltons
+- Login with dalton's credentials on Haasya's laptop
 his checks: trying to sign up as an existing user, usernames cannot be duplicated (we passed)
 login with dalton worked
 add a mood
