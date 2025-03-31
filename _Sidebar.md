@@ -16,5 +16,5 @@
 - [📦 CRC Cards](CRC-Cards)
 - [🎨 UI Mockup and Storyboard Sequence](https://github.com/cmput301-w25/project-team_thirty_six/wiki/UI-Mockup-and-Storyboard-Sequence)
 - [🔗 UML Diagram (Part 3)](https://github.com/cmput301-w25/project-team_thirty_six/wiki/UML-Diagram)
-- [🔗 UML Diagram (Part 4)]()
+- [🔗 UML Diagram (Part 4)](https://github.com/cmput301-w25/project-team_thirty_six/blob/main/UML_DIAGRAM_part_4.svg)
 
