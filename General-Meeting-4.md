@@ -6,6 +6,18 @@
 
 ---
 
+1. Sign up (then click login now) 
+2. then we log in
+3. explain the 3 moods thing
+4. click view mood deets for one of them 
+5. go back to home page, View feed
+6. Show off the filters (do a filter)
+7. Add mood (dalton), image, location,
+8. Show off that its done
+9. 
+
+
+---
 ### Team Follow-up Questions
 At the end of the team meeting, each member must answer the following:
 
