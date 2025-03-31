@@ -9,7 +9,7 @@
   - [Meeting 5 - 4th March 2025](Meeting‐Notes-Meeting‐5‐2025‐03‐04)
   - [Informal Meeting 2 - Discord](General-Meeting-2) 
   - [Meeting 6 - 11th March 2025](Meeting‐Notes-Meeting‐6‐2025‐03‐11)
-  - [Meeting 7 - 11th March 2025](Meeting‐Notes-Meeting‐7‐2025‐03‐18)
+  - [Meeting 7 - 11th March 2025](Meeting‐Notes Meeting‐7‐2025‐03‐18)
   - [Meeting 8 - 11th March 2025](Meeting-Notes-Meeting-8-2025-03-25)
   - [Informal Meeting 3 - Discord](General-Meeting-3)
   - [Informal Meeting 4 - In Person](General-Meeting-4)
