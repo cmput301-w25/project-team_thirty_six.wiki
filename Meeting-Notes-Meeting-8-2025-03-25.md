@@ -4,6 +4,8 @@
 
 **Absentees:** `N/A`
 
+---
+
 ### Project part 3 feedback:
 
 Not everyone has done the peer review form we need to get it in then we can get the grades or feedback.
@@ -30,33 +32,41 @@ Idea to interact with Spotify API to get sounds for moods.
 for the presentation, practice it, have a script, populate the database according to what you want to be able to demonstrate. Better to logout from the signup process and login to a user who has been using it for a long time. Everyone has to speak. At least for 30 seconds. 6 minutes. 2 minutes of questions afterwards. Most likely 
 
 ---
+### Team Follow-up Questions
+At the end of the team meeting, each member must answer the following:
 
-Scrum notes:
+1️⃣ What have you done over the last week?
 
-Dalton
-What did you do: Made map look nice, and made the filtering on the map. Added the mood feed to the map
-What I will do: I will add the query to restrict private moods and minor bug fixes
-Whats blocking you: nothin'
+2️⃣ What are you planning to do? _(Prevents conflict and allows more tasks to be accomplished)_
 
-Haasya
-Did: added image size validation, user error message for incorrect size, implemented draft 5km radius view
-plan: edit location, remove location, UML diagram, UI/Unit tests, wow factor attempt
-whats blocking you: understanding the current map location
+3️⃣ What is blocking you?
 
-Sheldon
-Did: Added search menu, added three recent moods to home screen and added currentuser as intent for mood details
-plan: fix clutterin on UI and database and intent tests
-whats blocking you: nothing
+**`Dalton`**
+- Did: Made map look nice, and made the filtering on the map. Added the mood feed to the map
+- Plan: I will add the query to restrict private moods and minor bug fixes
+- Blocks: nothin'
 
-Lawrence
-DId: Tested out the maps features and tried implementing wow factor
+**`Daniel`**
+- Did: Mood feed and filters for mood feed.
+- Plan: unit and intent tests for feed.
+- Blocks: No Blocks
 
-Daniel:
-Did: Mood feed and filters for mood feed.
-plan: unit and intent tests for feed.
-whats blocking you: nothing.
+**`Sheldon`**
+- Did: Added search menu, added three recent moods to home screen and added currentuser as intent for mood details
+- Plan: fix clutterin on UI and database and intent tests
+- Blocks: nothing
 
-Rhiyon:
-Did: Following Feature, Follow requests feature.
-plan: unit and intent test for following and follower, add views for user's followers and following in the profile with links to the user pages on click.
-what's blocking you: nothing
+**`Haasya`**
+- Did: added image size validation, user error message for incorrect size, implemented draft 5km radius view
+- Plan: edit location, remove location, UML diagram, UI/Unit tests, wow factor attempt
+- Blocks: understanding the current map location
+
+**`Rhiyon`**
+- Did: Following Feature, Follow requests feature.
+- Plan: unit and intent test for following and follower, add views for user's followers and following in the profile with links to the user pages on click.
+- Blocks: nothing
+
+**`Lawrence`**
+- Did: Tested out the maps features and tried implementing wow factor
+- Plan: `N/A`
+- Blocks: `N/A`
