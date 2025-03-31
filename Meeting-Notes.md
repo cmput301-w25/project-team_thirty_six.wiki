@@ -15,6 +15,6 @@ It will be regularly updated
 | Informal Meeting (2) | 2025-03-10 | Team Discord Meeting | [Minutes](General-Meeting-2) |
 | Sixth Meeting | 2025-03-11 | Lab Meeting/Demo | [Minutes](Meeting‐Notes-Meeting‐6‐2025‐03‐11) |
 | Seventh Meeting | 2025-03-18 | Lab Meeting/Demo | [Minutes](Meeting‐Notes-Meeting‐6‐2025‐03‐18) |
-| Eighth Meeting | 2025-03-25 | Lab Meeting | [Minutes](Meeting-Notes-Meeting-8-2025-03-25|
+| Eighth Meeting | 2025-03-25 | Lab Meeting | [Minutes](Meeting-Notes-Meeting-8-2025-03-25) |
 | Informal Meeting (3) | 2025-03-28 | Team Discord Meeting | [Minutes](General-Meeting-3) |
 | Informal Meeting (4) | 2025-03-31 | In Person Demo Practice | [Minutes](General-Meeting-4) |
