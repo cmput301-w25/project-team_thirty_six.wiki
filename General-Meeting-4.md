@@ -31,8 +31,8 @@ At the end of the team meeting, each member must answer the following:
 - Blocks: `N/A`
 
 **`Haasya`**
-- Did: Themes for bonus feature, UML diagram, 
-- Worked on: Completed themes
+- Did: Themes for bonus feature, UML diagram
+- Worked on: Completed themes, UML diagram, Documentation via wiki
 - Blocks: `N/A`
 
 **`Rhiyon`**
