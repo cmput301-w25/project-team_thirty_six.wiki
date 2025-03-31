@@ -1,6 +1,10 @@
-March 25, 2025 Meeting notes
+**Location:** In-Person (NREF 2-001)
 
-Project part 3 feedback:
+**Attendees:** `Sheldon`, `Daniel`, `Dalton`, `Haasya`, `Rhiyon`, `Lawrence`, `Carlin (TA)`
+
+**Absentees:** `N/A`
+
+### Project part 3 feedback:
 
 Not everyone has done the peer review form we need to get it in then we can get the grades or feedback.
 
@@ -10,20 +14,20 @@ For java docs - describe what the parameters are instead of leaving them blank. 
 
 Formatting issues with the UML. Clean the UML diagram, weird looking arrows. Unnecessary overlapping of lines. Avoid overlapping of lines. Box being too small, add a bit of extra space to all the boxes
 
-__________________________________________________________________________________________________________________________
+---
 
-Wow Factor Discussion
+### Wow Factor Discussion
 
 Here are some things we can do for a wow factor. First one is a must and of the other 3 we can choose 2:
-5 selections of preset themes with a range of colors. Automatically generated profile pictures. When you go to seomeone else's profile, it loads their theme on the app. See your own profile followers and following list, within the list if you click on a user, it takes you to their profile.
+5 selections of preset themes with a range of colors. Automatically generated profile pictures. When you go to someone else's profile, it loads their theme on the app. See your own profile followers and following list, within the list if you click on a user, it takes you to their profile.
 
 Idea to interact with Spotify API to get sounds for moods.
 
 ---
 
-Presentation notes:
+### Presentation notes:
 
-for the presentation, practice it, have a script, populate the database according to what you want to be able to demonstrate. Better to logout from the signup process and login to a user who has been using it for a long time. Everyone has to speak. Atleast for 30 seconds. 6 minutes. 2 minutes of questions afterwards. Most likely 
+for the presentation, practice it, have a script, populate the database according to what you want to be able to demonstrate. Better to logout from the signup process and login to a user who has been using it for a long time. Everyone has to speak. At least for 30 seconds. 6 minutes. 2 minutes of questions afterwards. Most likely 
 
 ---
 
