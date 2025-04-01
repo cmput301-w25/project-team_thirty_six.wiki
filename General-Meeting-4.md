@@ -33,8 +33,8 @@ At the end of the team meeting, each member must answer the following:
 - Blocks: `N/A`
 
 **`Daniel`**
-- Did: 
-- Worked on: 
+- Did: AI chatbot for bonus feature, tests
+- Worked on: added comments to remaining classes
 - Blocks: `N/A`
 
 **`Sheldon`**
